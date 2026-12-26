@@ -1,1 +1,1 @@
-# Hi-There-
+Hi, I'm Parash Gyawali (BiLLy), a game developer who enjoys turning ideas into fun, responsive experiences. I care about solid gameplay, clean code, and player-first design, and I'm always learning, prototyping, and open to collaboration.
